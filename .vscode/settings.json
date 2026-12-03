@@ -1,0 +1,12 @@
+{
+    "chat.tools.terminal.autoApprove": {
+        "/^npx tsc --noEmit$/": {
+            "approve": true,
+            "matchCommandLine": true
+        },
+        "/^npx eslint app/cursos/page\\.tsx components/CampoFormulario\\.tsx$/": {
+            "approve": true,
+            "matchCommandLine": true
+        }
+    }
+}
